@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Lesson2 - Simple Calculator App</string>
+    <string name="_10_5">10 + 5 = ?</string>
+    <string name="wrong_answer">Wrong Answer</string>
+</resources>
